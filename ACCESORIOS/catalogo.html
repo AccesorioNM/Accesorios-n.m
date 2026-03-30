@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catálogo</title>
+
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header class="header">
+  
+  <nav>
+    <a href="index.html" style="font-weight: 700;">INICIO</a>
+    <a href="catalogo.html" style="font-weight: 700;">CATALOGO</a>
+    <a href="soporte.html" style="font-weight: 700;">SOPORTE</a>
+  </nav>
+
+  <div class="icons" onclick="toggleCart()">
+    🛒 <span id="count">0</span>
+  </div>
+</header>
+
+<section class="productos">
+
+  <div class="producto">
+    <h3>HUBLOT/correa azul gamusa</h3>
+    <img src="" alt="pulsera" width="150"> 
+    <p>$100.000</p>
+    <button onclick="addToCart('HUBLOT/correa azul gamusa',100000)">Agregar</button>
+    <button onclick="buyNow('HUBLOT/correa azul gamusa',100000)">Comprar</button>
+  </div>
+
+  <div class="producto">
+    <h3>HUBLOT/correa gris cuero</h3>
+    <img src="" alt="pulsera" width="150">
+    <p>$100.000</p>
+    <button onclick="addToCart('HUBLOT/correa gris cuero',100000)">Agregar</button>
+    <button onclick="buyNow('HUBLOT/correa gris cuero',100000)">Comprar</button>
+  </div>
+
+  <div class="producto">
+    <h3>R.MILLE/samurai correa negra</h3>
+    <img src="" alt="pulsera" width="150">
+    <p>$85.000</p>
+    <button onclick="addToCart('R.MILLE/samurai correa negra',85000)">Agregar</button>
+    <button onclick="buyNow('R.MILLE/samurai correa negra',85000)">Comprar</button>
+  </div>
+
+  <div class="producto">
+    <h3>R.MILLE/samurai correa blanca</h3>
+    <img src="" alt="pulsera" width="150">
+    <p>$85.000</p>
+    <button onclick="addToCart('R.MILLE/samurai correa blanca',85000)">Agregar</button>
+    <button onclick="buyNow('R.MILLE/samurai correa blanca',85000)">Comprar</button>
+  </div>
+
+  <div class="producto">
+    <h3>CARTIER/bisel palo rosa</h3>
+    <img src="" alt="pulsera" width="150">
+    <p>$80.000</p>
+    <button onclick="addToCart('CARTIER/bisel palo rosa',80000)">Agregar</button>
+    <button onclick="buyNow('CARTIER/bisel palo rosa',80000)">Comprar</button>
+  </div>
+
+  <div class="producto">
+    <h3>CARTIER/bisel cafe oscuro</h3>
+    <img src="" alt="pulsera" width="150">
+    <p>$80.000</p>
+    <button onclick="addToCart('CARTIER/bisel cafe oscuro',80000)">Agregar</button>
+    <button onclick="buyNow('CARTIER/bisel cafe oscuro',80000)">Comprar</button>
+  </div>
+
+  <div class="producto">
+    <h3>ROLEX NEREIDE/plateado dorado/pulso</h3>
+    <img src="" alt= width="150">
+    <p>$85.0000</p>
+    <button onclick="addToCart('ROLEX NEREIDE/plateado dorado/pulso',85000)">Agregar</button>
+    <button onclick="buyNow('ROLEX NEREIDE/plateado dorado/pulso',85000)">Comprar</button>
+  </div>
+
+  <div class="producto">
+    <h3>G.SHOCK/correa blanca/bisel trans</h3>
+    <img src="" alt= width="150">
+    <p>$70.0000</p>
+    <button onclick="addToCart('G.SHOCK/correa blanca/bisel trans',70000)">Agregar</button>
+    <button onclick="buyNow('G.SHOCK/correa blanca/bisel trans',70000)">Comprar</button>
+  </div>
+</section>
+
+<!-- CARRITO -->
+<div id="cart" class="cart">
+  <h2>Carrito</h2>
+
+  <input id="nombre" placeholder="Nombre">
+  <input id="direccion" placeholder="Dirección">
+  <input id="ciudad" placeholder="Ciudad">
+
+  <ul id="cart-items"></ul>
+  <h3 id="total"></h3>
+
+  <button onclick="checkout()">Comprar por WhatsApp</button>
+</div>
+<footer>
+ <p><footer style="background:#111; color:white; padding:20px;">
+  <p style="font-weight: 700;">© 2026</p>
+  
+  <p>
+    <a href="#" style="color:lightblue;">Facebook</a> | <a href="#" style="color:lightblue;">Instagram</a>  
+</p>
+ <img src="logo.png.jpg" class="logo">
+</footer>
+</body>
+</html>
